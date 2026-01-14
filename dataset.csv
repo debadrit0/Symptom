@@ -1,0 +1,127 @@
+Disease,Type,Symptoms
+Common Cold,Infectious,runny nose sneezing cough sore throat mild fever congestion
+Influenza,Infectious,high fever chills body ache fatigue dry cough sore throat
+COVID-19,Infectious,fever cough fatigue breathlessness loss of taste loss of smell
+Dengue Fever,Infectious,high fever severe headache joint pain rash bleeding gums
+Malaria,Infectious,cyclic fever chills sweating headache nausea weakness
+Typhoid Fever,Infectious,prolonged fever abdominal pain constipation diarrhea weakness
+Tuberculosis,Infectious,chronic cough weight loss night sweats fever fatigue
+Pneumonia,Infectious,fever productive cough chest pain breathlessness chills
+Bronchitis,Infectious,persistent cough mucus chest discomfort mild fever fatigue
+Sinusitis,Infectious,facial pain nasal blockage thick discharge fever headache
+Tonsillitis,Infectious,sore throat swollen tonsils fever difficulty swallowing
+Conjunctivitis,Infectious,red eyes itching burning sensation discharge watery eyes
+Chickenpox,Infectious,itchy blisters fever fatigue body ache loss of appetite
+Measles,Infectious,high fever rash cough runny nose red eyes
+Hepatitis A,Infectious,jaundice fatigue nausea abdominal pain dark urine
+Hepatitis B,Infectious,jaundice liver pain fatigue joint pain nausea
+HIV Infection,Infectious,recurrent infections weight loss fever night sweats diarrhea
+Food Poisoning,Infectious,vomiting diarrhea abdominal cramps dehydration fever
+UTI,Infectious,burning urination frequent urination urgency abdominal pain fever
+Fungal Infection,Infectious,itching redness scaling skin cracking discoloration
+Asthma,Noninfectious,wheezing chest tightness shortness of breath cough night symptoms
+Allergic Rhinitis,Noninfectious,sneezing itching watery eyes runny nose rash swelling
+Migraine,Noninfectious,throbbing headache nausea light sensitivity visual aura vomiting
+Hypertension,Noninfectious,headache dizziness blurred vision nosebleeds fatigue
+Heart Attack,Emergency,crushing chest pain radiating pain left arm pain sweating nausea
+Stroke,Emergency,facial droop arm weakness slurred speech confusion dizziness
+Diabetes Mellitus,Noninfectious,excess thirst frequent urination hunger fatigue blurred vision
+Hypothyroidism,Noninfectious,weight gain cold intolerance fatigue dry skin hair loss
+Hyperthyroidism,Noninfectious,weight loss heat intolerance palpitations tremors anxiety
+Anemia,Noninfectious,fatigue pale skin dizziness shortness of breath headache weakness
+Gastritis,Noninfectious,upper abdominal pain nausea bloating indigestion vomiting
+GERD,Noninfectious,heartburn acid reflux chest pain difficulty swallowing chronic cough
+Arthritis,Noninfectious,joint pain stiffness swelling redness reduced movement
+Depression,Noninfectious,persistent sadness fatigue loss of interest sleep changes appetite loss
+Anxiety Disorder,Noninfectious,excessive worry restlessness palpitations sweating trembling
+Appendicitis,Emergency,severe abdominal pain right lower abdomen vomiting fever tenderness
+Meningitis,Emergency,high fever stiff neck severe headache vomiting confusion sensitivity to light
+Sepsis,Emergency,high fever chills rapid heartbeat confusion low blood pressure weakness
+Kidney Stones,Noninfectious,severe flank pain vomiting blood in urine painful urination
+Peptic Ulcer,Noninfectious,stomach pain burning sensation nausea vomiting weight loss
+Liver Cirrhosis,Noninfectious,jaundice abdominal swelling fatigue easy bruising confusion
+Cholera,Infectious,profuse watery diarrhea vomiting severe dehydration muscle cramps
+Leptospirosis,Infectious,fever muscle pain redness in eyes headache rash
+Zika Virus,Infectious,mild fever rash joint pain conjunctivitis headache
+Chikungunya,Infectious,fever severe joint pain rash muscle ache headache
+Herpes Infection,Infectious,painful blisters itching burning sensation fever
+Polio,Infectious,fever paralysis muscle weakness fatigue headache
+Toxic Shock Syndrome,Emergency,high fever rash low blood pressure vomiting confusion
+Rabies,Emergency,fever hydrophobia agitation hallucinations paralysis confusion
+Tetanus,Infectious,muscle stiffness jaw locking painful spasms fever sweating
+Ebola Virus Disease,Infectious,high fever bleeding vomiting diarrhea severe weakness
+Lung Cancer,Noninfectious,chronic cough weight loss chest pain coughing blood breathlessness
+Breast Cancer,Noninfectious,breast lump pain nipple discharge skin changes swelling
+Colon Cancer,Noninfectious,blood in stool abdominal pain weight loss fatigue constipation
+Prostate Cancer,Noninfectious,difficulty urinating weak stream pelvic discomfort fatigue
+Pancreatitis,Noninfectious,upper abdominal pain vomiting fever rapid pulse back pain
+Gall Bladder Disease,Noninfectious,right upper abdominal pain nausea vomiting indigestion fever
+Acute Kidney Failure,Emergency,reduced urination swelling confusion nausea fatigue
+Chronic Kidney Disease,Noninfectious,fatigue swelling shortness of breath nausea itching
+Rheumatic Fever,Infectious,fever joint pain rash chest pain palpitations
+Multiple Sclerosis,Noninfectious,numbness vision problems fatigue muscle weakness imbalance
+Parkinson Disease,Noninfectious,tremors stiffness slow movement imbalance fatigue
+Alzheimer Disease,Noninfectious,memory loss confusion difficulty speaking behavioral changes
+Epilepsy,Emergency,seizures confusion temporary paralysis headache loss of consciousness
+Concussion,Emergency,headache confusion dizziness nausea blurred vision sensitivity to light
+Heat Stroke,Emergency,very high body temperature confusion fainting nausea rapid heartbeat
+Hypoglycemia,Emergency,dizziness sweating confusion weakness fainting blurred vision
+Hyperglycemia,Noninfectious,excess thirst frequent urination fatigue nausea blurred vision
+Dehydration,Noninfectious,dry mouth dizziness reduced urination fatigue rapid pulse
+Gout,Noninfectious,severe joint pain redness swelling warmth in joints
+Osteoporosis,Noninfectious,bone pain fractures height loss back pain
+Bronchial Asthma,Emergency,wheezing severe breathlessness chest tightness coughing
+COPD,Noninfectious,chronic cough breathlessness wheezing fatigue frequent infections
+Laryngitis,Infectious,hoarseness sore throat dry cough difficulty speaking fever
+Pharyngitis,Infectious,sore throat fever cough pain while swallowing fatigue
+Acute Diarrhea,Infectious,loose stool vomiting cramps dehydration fever
+Chronic Diarrhea,Noninfectious,loose stool weight loss fatigue anemia dehydration
+Irritable Bowel Syndrome,Noninfectious,abdominal pain bloating constipation diarrhea
+Crohn Disease,Noninfectious,abdominal pain chronic diarrhea weight loss fatigue
+Ulcerative Colitis,Noninfectious,blood in stool abdominal cramps fatigue diarrhea
+Hemorrhoids,Noninfectious,pain during defecation blood in stool itching anal discomfort
+Psoriasis,Noninfectious,scaly patches itching redness dry cracked skin
+Eczema,Noninfectious,itching redness rash swelling dry skin
+Acne,Noninfectious,pimples oily skin redness blackheads whiteheads
+Alopecia,Noninfectious,hair loss thinning patches bald spots itching
+Cataract,Noninfectious,blurred vision difficulty seeing glare faded colors
+Glaucoma,Emergency,eye pain vision loss headache nausea halos around lights
+Retinal Detachment,Emergency,sudden vision loss flashes floaters blurred vision
+Otitis Externa,Infectious,ear pain itching discharge hearing difficulty
+Hearing Loss,Noninfectious,difficulty hearing ringing in ears dizziness
+Vertigo,Noninfectious,dizziness imbalance nausea vomiting ringing in ears
+Osteoarthritis,Noninfectious,joint pain stiffness reduced movement swelling
+Rheumatoid Arthritis,Noninfectious,joint swelling pain stiffness fever fatigue
+Back Pain Syndrome,Noninfectious,lower back pain stiffness muscle spasm numbness
+Sciatica,Noninfectious,back pain radiating leg pain numbness tingling weakness
+Fracture,Emergency,severe pain swelling deformity inability to move limb
+Burn Injury,Emergency,severe skin pain redness blisters swelling fever
+Frostbite,Noninfectious,numbness pale skin coldness swelling blistering
+Hypothermia,Emergency,very low body temperature confusion shivering drowsiness
+Bipolar Disorder,Noninfectious,mood swings hyperactivity sadness insomnia fatigue
+Schizophrenia,Noninfectious,hallucinations delusions confusion social withdrawal
+ADHD,Noninfectious,inattention hyperactivity impulsivity poor concentration
+Autism Spectrum Disorder,Noninfectious,communication difficulty social interaction issues
+Insomnia,Noninfectious,difficulty sleeping irritability fatigue poor concentration
+Gastroenteritis,Infectious,vomiting diarrhea abdominal pain fever dehydration
+Salmonella Infection,Infectious,fever diarrhea vomiting abdominal cramps headache
+Strep Throat,Infectious,severe sore throat fever swollen lymph nodes difficulty swallowing
+Whooping Cough,Infectious,violent cough vomiting breathlessness fatigue fever
+Lyme Disease,Infectious,fever rash fatigue joint pain headache chills
+Toxic Hepatitis,Noninfectious,jaundice nausea vomiting abdominal pain fatigue
+Alcohol Poisoning,Emergency,confusion vomiting slow breathing unconsciousness
+Drug Overdose,Emergency,unconsciousness seizures vomiting confusion slow breathing
+Asthma Attack,Emergency,severe breathlessness wheezing chest tightness rapid pulse
+Acute Asthma,Emergency,night breathlessness cough wheezing difficulty speaking
+Brain Tumor,Emergency,severe headache seizures vomiting vision problems confusion
+Acute Psychosis,Emergency,confusion agitation hallucinations violent behavior
+Panic Attack,Noninfectious,racing heartbeat sweating trembling fear dizziness
+Acute Allergy,Emergency,swelling of lips breathlessness rash low blood pressure
+Anaphylaxis,Emergency,severe breathing difficulty swelling collapse dizziness rash
+Chronic Fatigue Syndrome,Noninfectious,extreme tiredness muscle pain headache poor sleep
+Fibromyalgia,Noninfectious,chronic body pain fatigue sleep disturbance stiffness
+Acute Kidney Infection,Infectious,fever flank pain burning urination nausea vomiting
+Acute Liver Failure,Emergency,jaundice confusion vomiting severe weakness coma
+Acute Respiratory Distress,Emergency,severe breathlessness rapid breathing low oxygen confusion
+Bronchial Infection,Infectious,cough fever chest discomfort mucus fatigue
+Acute Pneumonia,Emergency,severe chest pain breathlessness high fever confusion
